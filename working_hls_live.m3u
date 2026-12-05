@@ -1,7 +1,7 @@
 #EXTM3U
 #LABEL: Working Adult HLS (auto-refresh ready)
-#REFRESHED: 2026-12-04 20:38 UTC
-#ENTRIES: 29
+#REFRESHED: 2026-12-05 07:13 UTC
+#ENTRIES: 30
 #NOTE: Pure HLS only — no MPD / no Widevine. Dead links stripped.
 
 #EXTINF:-1 group-title="Adult TV",Babes TV
@@ -30,6 +30,12 @@ http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
 
 #EXTINF:-1 group-title="Adult TV",Leo TV HD
 http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
+
+#EXTINF:-1 group-title="Adult TV",Miami TV Models
+#EXTVLCOPT:http-origin=https://miamitv.com
+#EXTVLCOPT:http-referrer=https://miamitv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0
+https://59ec5453559f0.streamlock.net/miamitvmodels/smil:529634/playlist.m3u8
 
 #EXTINF:-1 group-title="Adult TV",PassionXXX HD
 https://5f22d76e220e1.streamlock.net/canale9/canale9/playlist.m3u8
