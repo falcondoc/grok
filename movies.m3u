@@ -1,6 +1,12 @@
 #EXTM3U
 #LABEL: Vixen Movies (Pornhub channel top)
-#REFRESHED: 2026-12-27 18:51 UTC
-#ENTRIES: 0
+#REFRESHED: 2026-12-27 23:48 UTC
+#ENTRIES: 2
 #SOURCE: https://www.pornhub.com/channels/vixen
 #NOTE: HLS tokens expire; run refresh_vixen_movies.py or GitHub Action to renew.
+
+#EXTINF:-1 tvg-id="6b199aaa3735f" tvg-name="Fit Beauty Liv Lauren Rides Cock Passionately Outdoors" tvg-logo="https://pix-fl.phncdn.com/c6541/videos/202612/09/72190125/original/01a25c4e-3205-71b5-a7d6-b8532c225179.png/plain/rs:fit:320:180?hdnea=st=1798414813~exp=1798501213~hdl=-1~hmac=34be29cbd579097c2cccd61d3f04a7064693951b" group-title="Vixen",Fit Beauty Liv Lauren Rides Cock Passionately Outdoors
+https://hv-h.phncdn.com/hls/c6541/videos/202612/09/72190125/1080P_4000K_72190125.mp4/master.m3u8?h=bXKCb28hYlj9g5F5In%2FFyokt47U%3D&e=1798418791&f=1
+
+#EXTINF:-1 tvg-id="6b0dc299ef875" tvg-name="- A Decade of Vixen Angels - Anniversary Compilation" tvg-logo="https://pix-fl.phncdn.com/c6541/videos/202611/30/71085495/original/01a22e06-9a7c-7ca3-ba42-202c3c36d6fe.jpg/plain/rs:fit:320:180?hdnea=st=1798415056~exp=1798501456~hdl=-1~hmac=f62925a79c146b28f63b7b1b0ca383c77fe354e0" group-title="Vixen",- A Decade of Vixen Angels - Anniversary Compilation
+https://ev-h.phncdn.com/hls/c6541/videos/202611/30/71085495/1080P_4000K_71085495.mp4/master.m3u8?validfrom=1798411611&validto=1798418811&ipa=1&hdl=-1&hash=0GuWY%2BgwaeiLo6rvvpULOc8yvQI%3D
